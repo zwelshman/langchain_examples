@@ -1,0 +1,6 @@
+#Set Up UV
+Install uv
+uv init langchain
+cd langchain
+uv add requests
+uv run main.py
